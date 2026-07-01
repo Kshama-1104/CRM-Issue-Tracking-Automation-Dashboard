@@ -1,0 +1,14 @@
+import { PrismaClient } from '@prisma/client';
+
+import { env } from './env.js';
+
+export const prisma = new PrismaClient({
+  log:
+    env.nodeEnv === 'development'
+      ? ['error', 'warn']
+      : ['error'],
+  transactionOptions: {
+    timeout: 10000,
+    maxWait: 5000,
+  },
+});
