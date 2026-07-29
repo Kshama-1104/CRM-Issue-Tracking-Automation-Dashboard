@@ -239,7 +239,7 @@ TRUST_PROXY=true
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/gagandeepsingh76/CRM-Issue-Tracking-Automation-Dashboard.git
+git clone https://github.com/Kshama-1104/CRM-Issue-Tracking-Automation-Dashboard.md.git
 cd CRM-Issue-Tracking-Automation-Dashboard
 ```
 
@@ -377,12 +377,6 @@ VITE_API_BASE_URL
 - AI-powered CRM Insights
 - WebSocket Integration
 
----
-
-# Author
-
-## Gagandeep Singh
-- Student Research Associate Intern at IIT Kanpur
 ---
 
 # License
